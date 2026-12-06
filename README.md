@@ -43,6 +43,6 @@ Genius (Kinda) · Billionaire (Not Yet) · The Greatest Programmer That's Ever L
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Venkatesh-Shenoy-181920&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
 ### Top Languages
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Venkatesh-Shenoy-181920&layout=compact&theme=dark&cache_seconds=1)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatesh-Shenoy-181920&layout=compact&theme=dark)
 
 </div>
