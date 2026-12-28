@@ -30,11 +30,9 @@ Just a curious lad
 ### Design
 [![Canva](https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://www.canva.com/)
 
-### Tools
+### Tools & Deployment
 [![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-
-### AI Tools
 [![Lovable](https://img.shields.io/badge/LOVABLE-FF69B4?style=for-the-badge&logo=lovable&logoColor=white)](https://lovable.dev/)
 
 ---
