@@ -27,10 +27,8 @@ Just a curious lad
 ### Hardware
 [![Arduino](https://img.shields.io/badge/ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 
-### Design
+### Tools, Design & Deployment
 [![Canva](https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://www.canva.com/)
-
-### Tools & Deployment
 [![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 [![Lovable](https://img.shields.io/badge/LOVABLE-FF69B4?style=for-the-badge&logo=lovable&logoColor=white)](https://lovable.dev/)
