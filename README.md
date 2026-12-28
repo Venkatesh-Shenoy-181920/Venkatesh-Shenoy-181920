@@ -51,6 +51,8 @@ Just a curious lad
 ### Streak
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Venkatesh-Shenoy-181920&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
+</div>
+
 ## 🧪 The Workshop
 
 A collection of experiments, prototypes and technical explorations which are private ofcourse
@@ -58,9 +60,7 @@ A collection of experiments, prototypes and technical explorations which are pri
 - Exploring new architectures
 - Building small utilities
 - Breaking things to understand how they work
-- 
+
 ## ⚰️ Project Graveyard
 
 Every failed experiment is a lesson.
-
-</div>
