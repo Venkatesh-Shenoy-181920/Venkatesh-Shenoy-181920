@@ -34,10 +34,14 @@ Just a curious lad
 [![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 
+### AI Tools
+[![Lovable](https://img.shields.io/badge/LOVABLE-FF69B4?style=for-the-badge&logo=lovable&logoColor=white)](https://lovable.dev/)
+
 ---
 ## Live Projects
 <p>PhysiKit</p>
 <p>I.R.O.N.</p>
+<p>PocketFolders</p>
 
 ## 📊 GitHub Stats
 
