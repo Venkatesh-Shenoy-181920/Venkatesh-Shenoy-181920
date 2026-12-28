@@ -45,13 +45,22 @@ Just a curious lad
 
 ## 📊 GitHub Stats
 
-### Contribution Activity
-![Contribution Graph](https://ghchart.rshah.org/41CD52/Venkatesh-Shenoy-181920)
+### Top Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatesh-Shenoy-181920&layout=compact&theme=dark)
 
 ### Streak
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Venkatesh-Shenoy-181920&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
-### Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Venkatesh-Shenoy-181920&layout=compact&theme=dark)
+## 🧪 The Workshop
+
+A collection of experiments, prototypes and technical explorations which are private ofcourse
+- Testing unconventional ideas
+- Exploring new architectures
+- Building small utilities
+- Breaking things to understand how they work
+- 
+## ⚰️ Project Graveyard
+
+Every failed experiment is a lesson.
 
 </div>
